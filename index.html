@@ -1,0 +1,2547 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IRK INDUSTRIE | Installation & Maintenance Agroalimentaire</title>
+
+<meta name="description" content="IRK INDUSTRIE — Installation, maintenance, diagnostic et dépannage des équipements industriels et agroalimentaires à Tlemcen, Alger et partout en Algérie.">
+
+<style>
+:root{
+    --navy:#07141b;
+    --navy2:#0d202a;
+    --blue:#087dcc;
+    --blue2:#20a4ff;
+    --white:#ffffff;
+    --light:#f4f7f8;
+    --gray:#687983;
+    --border:#dfe7ea;
+    --dark:#111c22;
+    --success:#198754;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:90px;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.6;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+select,
+textarea{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+.section{
+    padding:100px 0;
+}
+
+.label{
+    color:var(--blue);
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.title{
+    font-size:clamp(36px,5vw,60px);
+    line-height:1.02;
+    letter-spacing:-2px;
+    margin-top:12px;
+}
+
+.text{
+    color:var(--gray);
+    max-width:700px;
+    margin-top:18px;
+    font-size:15px;
+}
+
+/* =========================
+TOP BAR
+========================= */
+
+.top{
+    background:#02080c;
+    color:#9baab1;
+    font-size:11px;
+}
+
+.top-inner{
+    min-height:38px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+/* =========================
+HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:9999;
+    background:rgba(7,20,27,.98);
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav{
+    min-height:76px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-mark{
+    width:45px;
+    height:45px;
+    border-radius:6px;
+    background:var(--blue);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.logo-name{
+    color:white;
+    font-size:17px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.logo-sub{
+    color:#84959d;
+    font-size:8px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:24px;
+}
+
+.nav-links a{
+    color:#c8d2d6;
+    font-size:12px;
+    font-weight:700;
+    transition:.2s;
+}
+
+.nav-links a:hover{
+    color:#36aaff;
+}
+
+.nav-btn{
+    padding:11px 15px;
+    background:var(--blue);
+    color:white!important;
+    border-radius:5px;
+}
+
+.menu{
+    display:none;
+    color:white;
+    background:none;
+    border:0;
+    font-size:28px;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero{
+    min-height:720px;
+    display:flex;
+    align-items:center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3,13,18,.97),
+            rgba(3,13,18,.84) 45%,
+            rgba(3,13,18,.30)
+        ),
+        url("https://images.pexels.com/photos/5953729/pexels-photo-5953729.jpeg?auto=compress&cs=tinysrgb&w=2000")
+        center/cover;
+}
+
+.hero-content{
+    max-width:780px;
+    padding:100px 0;
+}
+
+.hero-small{
+    color:#48b1ff;
+    text-transform:uppercase;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:3px;
+}
+
+.hero h1{
+    color:white;
+    font-size:clamp(48px,7vw,84px);
+    line-height:.94;
+    letter-spacing:-4px;
+    margin-top:18px;
+}
+
+.hero h1 span{
+    color:#31a9ff;
+}
+
+.hero p{
+    max-width:680px;
+    color:#c0cdd2;
+    margin-top:25px;
+    font-size:16px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:32px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:50px;
+    padding:0 21px;
+    border-radius:6px;
+    font-size:12px;
+    font-weight:900;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition:.25s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.primary{
+    background:var(--blue);
+    color:white;
+}
+
+.primary:hover{
+    background:var(--blue2);
+}
+
+.secondary{
+    background:transparent;
+    color:white;
+    border-color:rgba(255,255,255,.3);
+}
+
+.secondary:hover{
+    border-color:white;
+}
+
+.hero-stats{
+    display:flex;
+    gap:45px;
+    margin-top:55px;
+    padding-top:25px;
+    border-top:1px solid rgba(255,255,255,.15);
+}
+
+.hero-stats strong{
+    display:block;
+    color:white;
+    font-size:22px;
+}
+
+.hero-stats span{
+    color:#82949c;
+    font-size:9px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+/* =========================
+INTRO
+========================= */
+
+.intro{
+    background:white;
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.intro-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.intro-card{
+    background:#f4f7f8;
+    border:1px solid var(--border);
+    padding:25px;
+    min-height:145px;
+    border-radius:10px;
+    transition:.25s;
+}
+
+.intro-card:hover{
+    transform:translateY(-4px);
+}
+
+.intro-card strong{
+    display:block;
+    font-size:25px;
+}
+
+.intro-card span{
+    color:var(--gray);
+    font-size:11px;
+}
+
+/* =========================
+MACHINES
+========================= */
+
+.machines{
+    background:#f4f7f8;
+}
+
+.machine-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.machine{
+    background:white;
+    border-radius:13px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    transition:.3s;
+}
+
+.machine:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 50px rgba(5,25,35,.12);
+}
+
+.machine-image{
+    height:270px;
+    overflow:hidden;
+    background:#dce4e7;
+}
+
+.machine-image img{
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.machine:hover img{
+    transform:scale(1.05);
+}
+
+.machine-info{
+    padding:23px;
+}
+
+.machine-number{
+    color:var(--blue);
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.machine h3{
+    margin-top:7px;
+    font-size:20px;
+}
+
+.machine p{
+    margin-top:7px;
+    color:var(--gray);
+    font-size:12px;
+}
+
+/* =========================
+FEATURED
+========================= */
+
+.featured{
+    background:white;
+}
+
+.featured-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+    gap:15px;
+}
+
+.featured-main{
+    height:570px;
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+.featured-main img{
+    height:100%;
+    object-fit:cover;
+}
+
+.featured-side{
+    display:grid;
+    grid-template-rows:1fr 1fr;
+    gap:15px;
+}
+
+.featured-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+.featured-item img{
+    height:100%;
+    object-fit:cover;
+}
+
+.caption{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:60px 22px 20px;
+    background:linear-gradient(transparent,rgba(0,0,0,.85));
+    color:white;
+}
+
+.caption h3{
+    font-size:20px;
+}
+
+.caption p{
+    color:#cbd6da;
+    font-size:10px;
+}
+
+/* =========================
+SERVICES
+========================= */
+
+.services{
+    background:#07141b;
+    color:white;
+}
+
+.services .title{
+    color:white;
+}
+
+.services .text{
+    color:#9aadb6;
+}
+
+.service-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+}
+
+.service{
+    padding:30px;
+    min-height:230px;
+    border:1px solid rgba(255,255,255,.09);
+    background:rgba(255,255,255,.04);
+    border-radius:12px;
+    transition:.25s;
+}
+
+.service:hover{
+    transform:translateY(-4px);
+    background:rgba(255,255,255,.07);
+}
+
+.service-number{
+    color:#37aaff;
+    font-weight:900;
+    font-size:11px;
+}
+
+.service h3{
+    margin-top:20px;
+    font-size:19px;
+}
+
+.service p{
+    margin-top:9px;
+    color:#8fa4ae;
+    font-size:11px;
+}
+
+/* =========================
+ABOUT
+========================= */
+
+.about{
+    background:#f4f7f8;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-photo{
+    height:560px;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.about-photo img{
+    height:100%;
+    object-fit:cover;
+}
+
+.checks{
+    margin-top:25px;
+    display:grid;
+    gap:10px;
+}
+
+.check{
+    background:white;
+    border:1px solid var(--border);
+    padding:14px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:700;
+}
+
+/* =========================
+LOCATIONS
+========================= */
+
+.locations{
+    background:white;
+}
+
+.location-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.location-card{
+    padding:40px;
+    border-radius:15px;
+    background:#f4f7f8;
+    border:1px solid var(--border);
+    position:relative;
+    overflow:hidden;
+}
+
+.location-card::after{
+    content:"";
+    position:absolute;
+    width:140px;
+    height:140px;
+    right:-60px;
+    top:-60px;
+    border-radius:50%;
+    background:rgba(8,125,204,.08);
+}
+
+.location-icon{
+    width:50px;
+    height:50px;
+    border-radius:8px;
+    background:var(--blue);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+}
+
+.location-card h3{
+    margin-top:22px;
+    font-size:27px;
+}
+
+.location-card p{
+    color:var(--gray);
+    font-size:13px;
+    margin-top:8px;
+}
+
+.location-card a{
+    display:inline-block;
+    margin-top:18px;
+    color:var(--blue);
+    font-size:12px;
+    font-weight:900;
+}
+
+/* =========================
+PROCESS
+========================= */
+
+.process{
+    background:#f4f7f8;
+}
+
+.process-grid{
+    margin-top:45px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+}
+
+.step{
+    padding:28px;
+    background:white;
+    border-top:3px solid var(--blue);
+}
+
+.step-number{
+    color:#c4d0d5;
+    font-size:42px;
+    font-weight:900;
+}
+
+.step h3{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.step p{
+    color:var(--gray);
+    font-size:11px;
+    margin-top:7px;
+}
+
+/* =========================
+COVERAGE
+========================= */
+
+.coverage{
+    background:#f4f7f8;
+}
+
+.coverage-box{
+    min-height:520px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:#07141b;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.coverage-copy{
+    padding:60px;
+    color:white;
+}
+
+.coverage-copy .title{
+    color:white;
+}
+
+.coverage-copy .text{
+    color:#9eb0b8;
+}
+
+.wilayas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:7px;
+    margin-top:28px;
+}
+
+.wilayas span{
+    padding:6px 10px;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:30px;
+    color:#c3d0d5;
+    font-size:9px;
+}
+
+.coverage-photo{
+    background:
+        linear-gradient(90deg,rgba(7,20,27,.15),transparent),
+        url("https://images.pexels.com/photos/31352672/pexels-photo-31352672.jpeg?auto=compress&cs=tinysrgb&w=1600")
+        center/cover;
+}
+
+/* =========================
+CTA
+========================= */
+
+.cta{
+    background:var(--blue);
+    padding:75px 0;
+}
+
+.cta-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+}
+
+.cta h2{
+    color:white;
+    font-size:clamp(30px,4vw,50px);
+    line-height:1;
+}
+
+.cta p{
+    color:#d8efff;
+    margin-top:10px;
+    font-size:13px;
+}
+
+.white-btn{
+    background:white;
+    color:#07141b;
+}
+
+.white-btn:hover{
+    background:#f0f0f0;
+}
+
+/* =========================
+CONTACT
+========================= */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:.7fr 1.3fr;
+    gap:18px;
+}
+
+.contact-info{
+    padding:40px;
+    border-radius:15px;
+    background:linear-gradient(145deg,#07141b,#123444);
+    color:white;
+}
+
+.contact-info h3{
+    font-size:27px;
+}
+
+.contact-line{
+    padding:19px 0;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.contact-line small{
+    display:block;
+    color:#77909b;
+    text-transform:uppercase;
+    font-size:9px;
+    letter-spacing:1px;
+}
+
+.contact-line strong,
+.contact-line a{
+    display:block;
+    color:white;
+    margin-top:4px;
+    font-size:13px;
+}
+
+.contact-line a:hover{
+    color:#36aaff;
+}
+
+.form-box{
+    padding:40px;
+    border:1px solid var(--border);
+    border-radius:15px;
+}
+
+.form-box h3{
+    font-size:27px;
+}
+
+.form-box > p{
+    color:var(--gray);
+    font-size:11px;
+}
+
+form{
+    margin-top:25px;
+    display:grid;
+    gap:14px;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+
+.field{
+    display:grid;
+    gap:6px;
+}
+
+.field label{
+    font-size:10px;
+    font-weight:800;
+}
+
+.field input,
+.field select,
+.field textarea{
+    width:100%;
+    border:1px solid #d5e0e4;
+    border-radius:7px;
+    padding:12px;
+    outline:none;
+    font-size:12px;
+    background:white;
+}
+
+.field textarea{
+    min-height:130px;
+    resize:vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus{
+    border-color:var(--blue);
+}
+
+.success{
+    display:none;
+    padding:12px;
+    background:#e8f7ee;
+    color:#176b39;
+    font-size:11px;
+    border-radius:7px;
+}
+
+.error{
+    display:none;
+    padding:12px;
+    background:#fff0f0;
+    color:#a52a2a;
+    font-size:11px;
+    border-radius:7px;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+    background:#02080c;
+    color:#81939c;
+    padding:40px 0;
+}
+
+.footer-inner{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.footer-logo{
+    color:white;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.footer-inner p{
+    font-size:9px;
+    margin-top:5px;
+}
+
+/* =========================
+BACK TO TOP
+========================= */
+
+.back-top{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:45px;
+    height:45px;
+    border:0;
+    border-radius:50%;
+    background:var(--blue);
+    color:white;
+    font-size:18px;
+    display:none;
+    z-index:999;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.back-top.show{
+    display:block;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        gap:13px;
+    }
+
+    .machine-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .top-inner{
+        flex-direction:column;
+        align-items:flex-start;
+        padding:7px 0;
+        gap:3px;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:76px;
+        left:0;
+        right:0;
+        background:#07141b;
+        padding:20px 4%;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:18px;
+        box-shadow:0 15px 30px rgba(0,0,0,.2);
+    }
+
+    .nav-links.open{
+        display:flex;
+    }
+
+    .hero{
+        min-height:680px;
+    }
+
+    .hero h1{
+        letter-spacing:-2px;
+    }
+
+    .intro-grid,
+    .about-grid,
+    .featured-grid,
+    .coverage-box,
+    .contact-grid,
+    .location-grid{
+        grid-template-columns:1fr;
+    }
+
+    .machine-grid,
+    .service-grid,
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .featured-main{
+        height:400px;
+    }
+
+    .featured-side{
+        height:500px;
+    }
+
+    .coverage-photo{
+        min-height:350px;
+    }
+
+    .cta-inner{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .footer-inner{
+        flex-direction:column;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .section{
+        padding:75px 0;
+    }
+
+    .intro-cards{
+        grid-template-columns:1fr;
+    }
+
+    .row{
+        grid-template-columns:1fr;
+    }
+
+    .hero-stats{
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .contact-info,
+    .form-box{
+        padding:25px;
+    }
+
+    .coverage-copy{
+        padding:35px 25px;
+    }
+
+    .location-card{
+        padding:28px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+TOP
+========================= -->
+
+<div class="top">
+    <div class="container top-inner">
+        <span>📍 Tlemcen & Alger, Algérie — Intervention nationale</span>
+        <span>✉ irkindustrie@gmail.com</span>
+    </div>
+</div>
+
+<!-- =========================
+HEADER
+========================= -->
+
+<header>
+    <div class="container">
+
+        <nav class="nav">
+
+            <a href="#accueil" class="logo">
+
+                <div class="logo-mark">
+                    IRK
+                </div>
+
+                <div>
+                    <div class="logo-name">
+                        IRK INDUSTRIE
+                    </div>
+
+                    <div class="logo-sub">
+                        Installation • Maintenance • Agroalimentaire
+                    </div>
+                </div>
+
+            </a>
+
+            <button
+                class="menu"
+                id="menu"
+                aria-label="Ouvrir le menu">
+                ☰
+            </button>
+
+            <div
+                class="nav-links"
+                id="navLinks">
+
+                <a href="#machines">
+                    Machines
+                </a>
+
+                <a href="#services">
+                    Services
+                </a>
+
+                <a href="#expertise">
+                    Expertise
+                </a>
+
+                <a href="#implantations">
+                    Implantations
+                </a>
+
+                <a href="#zone">
+                    Intervention
+                </a>
+
+                <a
+                    href="#contact"
+                    class="nav-btn">
+                    Demander une intervention
+                </a>
+
+            </div>
+
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- =========================
+HERO
+========================= -->
+
+<section
+    class="hero"
+    id="accueil">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-small">
+                Installation & Maintenance des Équipements Agroalimentaires
+            </div>
+
+            <h1>
+                Machines.<br>
+                Production.<br>
+                <span>Fiabilité.</span>
+            </h1>
+
+            <p>
+                IRK INDUSTRIE accompagne les professionnels
+                dans l'installation, la maintenance,
+                le diagnostic et le dépannage des équipements
+                industriels et agroalimentaires.
+            </p>
+
+            <div class="buttons">
+
+                <a
+                    href="#contact"
+                    class="btn primary">
+                    Demander une intervention
+                </a>
+
+                <a
+                    href="#machines"
+                    class="btn secondary">
+                    Voir nos équipements
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>Tlemcen</strong>
+                    <span>Implantation</span>
+                </div>
+
+                <div>
+                    <strong>Alger</strong>
+                    <span>Implantation</span>
+                </div>
+
+                <div>
+                    <strong>B2B</strong>
+                    <span>Services industriels</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+INTRO
+========================= -->
+
+<section
+    class="section intro">
+
+    <div class="container">
+
+        <div class="intro-grid">
+
+            <div>
+
+                <div class="label">
+                    IRK INDUSTRIE
+                </div>
+
+                <h2 class="title">
+                    Des équipements industriels.
+                    Une approche technique.
+                </h2>
+
+                <p class="text">
+                    IRK INDUSTRIE propose des services destinés
+                    aux professionnels utilisant des machines,
+                    lignes de production et équipements
+                    industriels et agroalimentaires.
+                </p>
+
+            </div>
+
+            <div class="intro-cards">
+
+                <div class="intro-card">
+                    <strong>Machines</strong>
+                    <span>
+                        Équipements industriels et agroalimentaires.
+                    </span>
+                </div>
+
+                <div class="intro-card">
+                    <strong>Installation</strong>
+                    <span>
+                        Montage, assemblage et mise en service.
+                    </span>
+                </div>
+
+                <div class="intro-card">
+                    <strong>Maintenance</strong>
+                    <span>
+                        Maintenance préventive et corrective.
+                    </span>
+                </div>
+
+                <div class="intro-card">
+                    <strong>Dépannage</strong>
+                    <span>
+                        Diagnostic et intervention technique.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+MACHINES
+========================= -->
+
+<section
+    class="section machines"
+    id="machines">
+
+    <div class="container">
+
+        <div class="label">
+            Machines & équipements
+        </div>
+
+        <h2 class="title">
+            Les machines au cœur
+            de notre activité.
+        </h2>
+
+        <p class="text">
+            Une sélection de types d'équipements industriels
+            et agroalimentaires auxquels nos services
+            peuvent être destinés.
+        </p>
+
+        <div class="machine-grid">
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/18631424/pexels-photo-18631424.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Ligne industrielle de remplissage"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        01 / REMPLISSAGE
+                    </div>
+
+                    <h3>
+                        Machines de remplissage
+                    </h3>
+
+                    <p>
+                        Équipements automatisés pour le
+                        remplissage et la production.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/5532664/pexels-photo-5532664.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Machine industrielle de conditionnement"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        02 / CONDITIONNEMENT
+                    </div>
+
+                    <h3>
+                        Machines de conditionnement
+                    </h3>
+
+                    <p>
+                        Lignes automatisées destinées au
+                        conditionnement des produits.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/11679691/pexels-photo-11679691.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Machine de tri alimentaire"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        03 / TRI
+                    </div>
+
+                    <h3>
+                        Machines de tri
+                    </h3>
+
+                    <p>
+                        Équipements automatisés utilisés
+                        sur les lignes de production.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/31985602/pexels-photo-31985602.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Ligne industrielle de mise en bouteille"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        04 / BOTTLING
+                    </div>
+
+                    <h3>
+                        Lignes de mise en bouteille
+                    </h3>
+
+                    <p>
+                        Équipements de remplissage,
+                        transfert et production.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/5532720/pexels-photo-5532720.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Machine automatique de mise en conserve"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        05 / CANNING
+                    </div>
+
+                    <h3>
+                        Machines de mise en conserve
+                    </h3>
+
+                    <p>
+                        Machines automatisées pour les
+                        opérations de conditionnement.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="machine">
+
+                <div class="machine-image">
+
+                    <img
+                        src="https://images.pexels.com/photos/33514501/pexels-photo-33514501.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                        alt="Équipement industriel inox"
+                        loading="lazy">
+
+                </div>
+
+                <div class="machine-info">
+
+                    <div class="machine-number">
+                        06 / PROCESS
+                    </div>
+
+                    <h3>
+                        Équipements inox & process
+                    </h3>
+
+                    <p>
+                        Machines, tuyauteries et équipements
+                        de process industriel.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+FEATURED
+========================= -->
+
+<section
+    class="section featured"
+    id="expertise">
+
+    <div class="container">
+
+        <div class="label">
+            Environnement industriel
+        </div>
+
+        <h2 class="title">
+            Des équipements conçus
+            pour la production.
+        </h2>
+
+        <div class="featured-grid">
+
+            <div class="featured-main">
+
+                <img
+                    src="https://images.pexels.com/photos/2889347/pexels-photo-2889347.jpeg?auto=compress&cs=tinysrgb&w=1800"
+                    alt="Installation industrielle"
+                    loading="lazy">
+
+                <div class="caption">
+
+                    <h3>
+                        Équipements agroalimentaires
+                    </h3>
+
+                    <p>
+                        Process, production et environnement industriel.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="featured-side">
+
+                <div class="featured-item">
+
+                    <img
+                        src="https://images.pexels.com/photos/10922959/pexels-photo-10922959.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                        alt="Cuves industrielles en acier inoxydable"
+                        loading="lazy">
+
+                    <div class="caption">
+
+                        <h3>
+                            Cuves & équipements inox
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="featured-item">
+
+                    <img
+                        src="https://images.pexels.com/photos/5532984/pexels-photo-5532984.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                        alt="Installation industrielle"
+                        loading="lazy">
+
+                    <div class="caption">
+
+                        <h3>
+                            Installations industrielles
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+SERVICES
+========================= -->
+
+<section
+    class="section services"
+    id="services">
+
+    <div class="container">
+
+        <div class="label">
+            Nos services
+        </div>
+
+        <h2 class="title">
+            Installation, maintenance
+            et intervention technique.
+        </h2>
+
+        <p class="text">
+            Des services adaptés aux besoins des professionnels
+            utilisant des équipements industriels
+            et agroalimentaires.
+        </p>
+
+        <div class="service-grid">
+
+            <div class="service">
+                <div class="service-number">01</div>
+                <h3>Installation & Montage</h3>
+                <p>
+                    Montage, assemblage, réglage et mise
+                    en service des équipements.
+                </p>
+            </div>
+
+            <div class="service">
+                <div class="service-number">02</div>
+                <h3>Maintenance Préventive</h3>
+                <p>
+                    Contrôle et entretien régulier afin
+                    de limiter les arrêts de production.
+                </p>
+            </div>
+
+            <div class="service">
+                <div class="service-number">03</div>
+                <h3>Maintenance Corrective</h3>
+                <p>
+                    Recherche de panne, réparation et
+                    remplacement des composants concernés.
+                </p>
+            </div>
+
+            <div class="service">
+                <div class="service-number">04</div>
+                <h3>Dépannage Industriel</h3>
+                <p>
+                    Intervention technique pour identifier
+                    et résoudre les problèmes d'équipement.
+                </p>
+            </div>
+
+            <div class="service">
+                <div class="service-number">05</div>
+                <h3>Diagnostic Technique</h3>
+                <p>
+                    Analyse des équipements et recherche
+                    des causes de dysfonctionnement.
+                </p>
+            </div>
+
+            <div class="service">
+                <div class="service-number">06</div>
+                <h3>Lignes de Production</h3>
+                <p>
+                    Intervention sur les équipements
+                    composant les lignes de production.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+ABOUT
+========================= -->
+
+<section class="section about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-photo">
+
+                <img
+                    src="https://images.pexels.com/photos/34221997/pexels-photo-34221997.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                    alt="Machine industrielle moderne"
+                    loading="lazy">
+
+            </div>
+
+            <div>
+
+                <div class="label">
+                    À propos de IRK
+                </div>
+
+                <h2 class="title">
+                    Une entreprise orientée
+                    vers la fiabilité des équipements.
+                </h2>
+
+                <p class="text">
+                    IRK INDUSTRIE intervient dans le domaine
+                    de l'installation, de la maintenance,
+                    du diagnostic et du dépannage des
+                    équipements industriels et agroalimentaires.
+                </p>
+
+                <div class="checks">
+
+                    <div class="check">
+                        ✓ Installation et montage des équipements
+                    </div>
+
+                    <div class="check">
+                        ✓ Maintenance préventive et corrective
+                    </div>
+
+                    <div class="check">
+                        ✓ Diagnostic et dépannage
+                    </div>
+
+                    <div class="check">
+                        ✓ Intervention auprès des professionnels
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+LOCATIONS
+========================= -->
+
+<section
+    class="section locations"
+    id="implantations">
+
+    <div class="container">
+
+        <div class="label">
+            Nos implantations
+        </div>
+
+        <h2 class="title">
+            Présents à Tlemcen
+            et à Alger.
+        </h2>
+
+        <p class="text">
+            Deux implantations pour accompagner les
+            professionnels et faciliter les interventions
+            à travers l'Algérie.
+        </p>
+
+        <div class="location-grid">
+
+            <div class="location-card">
+
+                <div class="location-icon">
+                    📍
+                </div>
+
+                <h3>
+                    Tlemcen
+                </h3>
+
+                <p>
+                    Implantation IRK INDUSTRIE à Tlemcen,
+                    avec possibilité d'intervention dans
+                    l'ouest algérien et partout en Algérie.
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Tlemcen%2C%20Alg%C3%A9rie"
+                    target="_blank"
+                    rel="noopener">
+                    Voir sur Google Maps →
+                </a>
+
+            </div>
+
+            <div class="location-card">
+
+                <div class="location-icon">
+                    📍
+                </div>
+
+                <h3>
+                    Alger
+                </h3>
+
+                <p>
+                    Implantation IRK INDUSTRIE à Alger,
+                    permettant d'accompagner les clients
+                    du centre et des différentes régions.
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Alger%2C%20Alg%C3%A9rie"
+                    target="_blank"
+                    rel="noopener">
+                    Voir sur Google Maps →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+PROCESS
+========================= -->
+
+<section class="section process">
+
+    <div class="container">
+
+        <div class="label">
+            Notre méthode
+        </div>
+
+        <h2 class="title">
+            Une intervention structurée.
+        </h2>
+
+        <div class="process-grid">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Demande</h3>
+                <p>
+                    Vous nous présentez votre besoin
+                    ou votre équipement.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Analyse</h3>
+                <p>
+                    Nous recueillons les informations
+                    techniques nécessaires.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Intervention</h3>
+                <p>
+                    Les modalités d'intervention sont
+                    définies avec le client.
+                </p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <h3>Suivi</h3>
+                <p>
+                    Nous assurons le suivi de
+                    l'intervention réalisée.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+COVERAGE
+========================= -->
+
+<section
+    class="section coverage"
+    id="zone">
+
+    <div class="container">
+
+        <div class="coverage-box">
+
+            <div class="coverage-copy">
+
+                <div class="label">
+                    Zone d'intervention
+                </div>
+
+                <h2 class="title">
+                    De Tlemcen et Alger,
+                    partout en Algérie.
+                </h2>
+
+                <p class="text">
+                    IRK INDUSTRIE se déplace auprès des
+                    professionnels dans différentes régions
+                    du pays selon les besoins d'intervention.
+                </p>
+
+                <div class="wilayas">
+
+                    <span>Alger</span>
+                    <span>Tlemcen</span>
+                    <span>Oran</span>
+                    <span>Blida</span>
+                    <span>Boumerdès</span>
+                    <span>Tizi Ouzou</span>
+                    <span>Béjaïa</span>
+                    <span>Sétif</span>
+                    <span>Constantine</span>
+                    <span>Annaba</span>
+                    <span>Batna</span>
+                    <span>Chlef</span>
+                    <span>Biskra</span>
+                    <span>Djelfa</span>
+                    <span>Ouargla</span>
+                    <span>Ghardaïa</span>
+                    <span>Adrar</span>
+                    <span>El Oued</span>
+                    <span>Et autres wilayas</span>
+
+                </div>
+
+            </div>
+
+            <div class="coverage-photo"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+CTA
+========================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <div class="cta-inner">
+
+            <div>
+
+                <h2>
+                    Votre machine nécessite
+                    une intervention ?
+                </h2>
+
+                <p>
+                    Installation • Maintenance • Diagnostic • Dépannage
+                </p>
+
+            </div>
+
+            <a
+                href="#contact"
+                class="btn white-btn">
+                Demander une intervention →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+CONTACT
+========================= -->
+
+<section
+    class="section contact"
+    id="contact">
+
+    <div class="container">
+
+        <div class="label">
+            Contact
+        </div>
+
+        <h2 class="title">
+            Parlons de votre équipement.
+        </h2>
+
+        <p class="text">
+            Décrivez votre besoin et préparez directement
+            votre demande par email.
+        </p>
+
+        <div class="contact-grid">
+
+            <!-- CONTACT INFO -->
+
+            <div class="contact-info">
+
+                <h3>
+                    IRK INDUSTRIE
+                </h3>
+
+                <div class="contact-line">
+
+                    <small>
+                        Implantations
+                    </small>
+
+                    <strong>
+                        Tlemcen & Alger, Algérie
+                    </strong>
+
+                </div>
+
+                <div class="contact-line">
+
+                    <small>
+                        Zone
+                    </small>
+
+                    <strong>
+                        Intervention nationale
+                    </strong>
+
+                </div>
+
+                <div class="contact-line">
+
+                    <small>
+                        Email
+                    </small>
+
+                    <a href="mailto:irkindustrie@gmail.com">
+                        irkindustrie@gmail.com
+                    </a>
+
+                </div>
+
+                <div class="contact-line">
+
+                    <small>
+                        Activité
+                    </small>
+
+                    <strong>
+                        Installation & Maintenance
+                        des Équipements Agroalimentaires
+                    </strong>
+
+                </div>
+
+                <br>
+
+                <a
+                    href="mailto:irkindustrie@gmail.com"
+                    class="btn primary">
+                    ✉ Envoyer un email
+                </a>
+
+            </div>
+
+            <!-- FORM -->
+
+            <div class="form-box">
+
+                <h3>
+                    Demander une intervention
+                </h3>
+
+                <p>
+                    Remplissez les informations ci-dessous.
+                </p>
+
+                <form id="form">
+
+                    <div class="row">
+
+                        <div class="field">
+
+                            <label>
+                                Nom et prénom *
+                            </label>
+
+                            <input
+                                id="name"
+                                type="text"
+                                required>
+
+                        </div>
+
+                        <div class="field">
+
+                            <label>
+                                Entreprise *
+                            </label>
+
+                            <input
+                                id="company"
+                                type="text"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="field">
+
+                            <label>
+                                Email *
+                            </label>
+
+                            <input
+                                id="email"
+                                type="email"
+                                required>
+
+                        </div>
+
+                        <div class="field">
+
+                            <label>
+                                Téléphone *
+                            </label>
+
+                            <input
+                                id="phone"
+                                type="tel"
+                                required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="field">
+
+                            <label>
+                                Wilaya *
+                            </label>
+
+                            <input
+                                id="wilaya"
+                                type="text"
+                                required>
+
+                        </div>
+
+                        <div class="field">
+
+                            <label>
+                                Type d'intervention *
+                            </label>
+
+                            <select
+                                id="service"
+                                required>
+
+                                <option value="">
+                                    Sélectionner
+                                </option>
+
+                                <option>
+                                    Installation & montage
+                                </option>
+
+                                <option>
+                                    Maintenance préventive
+                                </option>
+
+                                <option>
+                                    Maintenance corrective
+                                </option>
+
+                                <option>
+                                    Dépannage industriel
+                                </option>
+
+                                <option>
+                                    Diagnostic technique
+                                </option>
+
+                                <option>
+                                    Machine de conditionnement
+                                </option>
+
+                                <option>
+                                    Ligne de production
+                                </option>
+
+                                <option>
+                                    Autre
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>
+                            Date souhaitée
+                        </label>
+
+                        <input
+                            id="date"
+                            type="date">
+
+                    </div>
+
+                    <div class="field">
+
+                        <label>
+                            Description du besoin *
+                        </label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Décrivez la machine, le problème ou votre projet..."
+                            required></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn primary">
+
+                        ✉ Préparer ma demande
+
+                    </button>
+
+                    <div
+                        class="success"
+                        id="success">
+
+                        Votre demande est prête.
+                        Votre messagerie va s'ouvrir.
+
+                    </div>
+
+                    <div
+                        class="error"
+                        id="error">
+
+                        Merci de remplir correctement
+                        tous les champs obligatoires.
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer>
+
+    <div class="container footer-inner">
+
+        <div>
+
+            <div class="footer-logo">
+                IRK INDUSTRIE
+            </div>
+
+            <p>
+                Installation & Maintenance
+                des Équipements Agroalimentaires
+            </p>
+
+        </div>
+
+        <div>
+
+            <p>
+                Tlemcen & Alger, Algérie
+            </p>
+
+            <p>
+                irkindustrie@gmail.com
+            </p>
+
+            <p>
+                © <span id="year"></span>
+                IRK INDUSTRIE
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- BACK TO TOP -->
+
+<button
+    class="back-top"
+    id="backTop"
+    aria-label="Retour en haut">
+    ↑
+</button>
+
+<!-- =========================
+JAVASCRIPT
+========================= -->
+
+<script>
+
+/* =========================
+MOBILE MENU
+========================= */
+
+const menu = document.getElementById("menu");
+const nav = document.getElementById("navLinks");
+
+menu.addEventListener("click", function(){
+
+    nav.classList.toggle("open");
+
+});
+
+/* Fermer le menu après clic */
+
+document.querySelectorAll(".nav-links a").forEach(function(link){
+
+    link.addEventListener("click", function(){
+
+        nav.classList.remove("open");
+
+    });
+
+});
+
+
+/* =========================
+YEAR
+========================= */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =========================
+CONTACT FORM
+========================= */
+
+const form = document.getElementById("form");
+const success = document.getElementById("success");
+const error = document.getElementById("error");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const name =
+        document.getElementById("name").value.trim();
+
+    const company =
+        document.getElementById("company").value.trim();
+
+    const email =
+        document.getElementById("email").value.trim();
+
+    const phone =
+        document.getElementById("phone").value.trim();
+
+    const wilaya =
+        document.getElementById("wilaya").value.trim();
+
+    const service =
+        document.getElementById("service").value;
+
+    const date =
+        document.getElementById("date").value ||
+        "À définir";
+
+    const message =
+        document.getElementById("message").value.trim();
+
+
+    /* Vérification */
+
+    if(
+        !name ||
+        !company ||
+        !email ||
+        !phone ||
+        !wilaya ||
+        !service ||
+        !message
+    ){
+
+        error.style.display = "block";
+        success.style.display = "none";
+
+        return;
+
+    }
+
+
+    /* Sujet */
+
+    const subject =
+        "Demande d'intervention - " + company;
+
+
+    /* Corps du mail */
+
+    const body =
+`Bonjour IRK INDUSTRIE,
+
+Je souhaite demander une intervention.
+
+INFORMATIONS CLIENT
+-------------------
+Nom et prénom : ${name}
+Entreprise : ${company}
+Email : ${email}
+Téléphone : ${phone}
+Wilaya : ${wilaya}
+
+INTERVENTION
+------------
+Type : ${service}
+Date souhaitée : ${date}
+
+DESCRIPTION
+-----------
+${message}
+
+Cordialement,
+
+${name}`;
+
+
+    /* Gmail */
+
+    const gmail =
+        "https://mail.google.com/mail/?" +
+        "view=cm&fs=1" +
+        "&to=irkindustrie@gmail.com" +
+        "&su=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+
+    success.style.display = "block";
+    error.style.display = "none";
+
+
+    /* Ouvrir Gmail */
+
+    window.open(gmail, "_blank");
+
+
+});
+
+
+/* =========================
+BACK TO TOP
+========================= */
+
+const backTop =
+    document.getElementById("backTop");
+
+window.addEventListener("scroll", function(){
+
+    if(window.scrollY > 500){
+
+        backTop.classList.add("show");
+
+    }else{
+
+        backTop.classList.remove("show");
+
+    }
+
+});
+
+
+backTop.addEventListener("click", function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+});
+
+</script>
+
+</body>
+</html>
