@@ -2100,200 +2100,142 @@ CONTACT
 
             </div>
 
-            <!-- FORM -->
+<form action="https://formsubmit.co/irkindustrie@gmail.com" method="POST">
 
-            <div class="form-box">
+    <input type="hidden" name="_subject" value="Nouvelle demande d'intervention - IRK INDUSTRIE">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+    <input type="hidden" name="_next" value="https://irkindustrie-cpu.github.io/irk-industrie/">
 
-                <h3>
-                    Demander une intervention
-                </h3>
+    <div class="row">
 
-                <p>
-                    Remplissez les informations ci-dessous.
-                </p>
+        <div class="field">
+            <label>Nom et prénom *</label>
+            <input
+                type="text"
+                name="Nom et prénom"
+                placeholder="Votre nom et prénom"
+                required>
+        </div>
 
-                <form id="form">
+        <div class="field">
+            <label>Entreprise *</label>
+            <input
+                type="text"
+                name="Entreprise"
+                placeholder="Nom de votre entreprise"
+                required>
+        </div>
 
-                    <div class="row">
+    </div>
 
-                        <div class="field">
+    <div class="row">
 
-                            <label>
-                                Nom et prénom *
-                            </label>
+        <div class="field">
+            <label>Email *</label>
+            <input
+                type="email"
+                name="Email"
+                placeholder="votre@email.com"
+                required>
+        </div>
 
-                            <input
-                                id="name"
-                                type="text"
-                                required>
+        <div class="field">
+            <label>Téléphone *</label>
+            <input
+                type="tel"
+                name="Téléphone"
+                placeholder="+213 XX XX XX XX"
+                required>
+        </div>
 
-                        </div>
+    </div>
 
-                        <div class="field">
+    <div class="row">
 
-                            <label>
-                                Entreprise *
-                            </label>
+        <div class="field">
+            <label>Wilaya *</label>
+            <input
+                type="text"
+                name="Wilaya"
+                placeholder="Tlemcen, Alger..."
+                required>
+        </div>
 
-                            <input
-                                id="company"
-                                type="text"
-                                required>
+        <div class="field">
+            <label>Type d'intervention *</label>
 
-                        </div>
+            <select name="Type d'intervention" required>
 
-                    </div>
+                <option value="">Sélectionner</option>
 
-                    <div class="row">
+                <option value="Installation et montage">
+                    Installation & montage
+                </option>
 
-                        <div class="field">
+                <option value="Maintenance préventive">
+                    Maintenance préventive
+                </option>
 
-                            <label>
-                                Email *
-                            </label>
+                <option value="Maintenance corrective">
+                    Maintenance corrective
+                </option>
 
-                            <input
-                                id="email"
-                                type="email"
-                                required>
+                <option value="Dépannage industriel">
+                    Dépannage industriel
+                </option>
 
-                        </div>
+                <option value="Diagnostic technique">
+                    Diagnostic technique
+                </option>
 
-                        <div class="field">
+                <option value="Machine de conditionnement">
+                    Machine de conditionnement
+                </option>
 
-                            <label>
-                                Téléphone *
-                            </label>
+                <option value="Ligne de production">
+                    Ligne de production
+                </option>
 
-                            <input
-                                id="phone"
-                                type="tel"
-                                required>
+                <option value="Autre">
+                    Autre
+                </option>
 
-                        </div>
+            </select>
+        </div>
 
-                    </div>
+    </div>
 
-                    <div class="row">
+    <div class="field">
 
-                        <div class="field">
+        <label>Date souhaitée</label>
 
-                            <label>
-                                Wilaya *
-                            </label>
+        <input
+            type="date"
+            name="Date souhaitée">
 
-                            <input
-                                id="wilaya"
-                                type="text"
-                                required>
+    </div>
 
-                        </div>
+    <div class="field">
 
-                        <div class="field">
+        <label>Description du besoin *</label>
 
-                            <label>
-                                Type d'intervention *
-                            </label>
+        <textarea
+            name="Description du besoin"
+            placeholder="Décrivez la machine, le problème ou votre projet..."
+            required></textarea>
 
-                            <select
-                                id="service"
-                                required>
+    </div>
 
-                                <option value="">
-                                    Sélectionner
-                                </option>
+    <button
+        type="submit"
+        class="btn primary">
 
-                                <option>
-                                    Installation & montage
-                                </option>
+        ✉ Envoyer ma demande
 
-                                <option>
-                                    Maintenance préventive
-                                </option>
+    </button>
 
-                                <option>
-                                    Maintenance corrective
-                                </option>
-
-                                <option>
-                                    Dépannage industriel
-                                </option>
-
-                                <option>
-                                    Diagnostic technique
-                                </option>
-
-                                <option>
-                                    Machine de conditionnement
-                                </option>
-
-                                <option>
-                                    Ligne de production
-                                </option>
-
-                                <option>
-                                    Autre
-                                </option>
-
-                            </select>
-
-                        </div>
-
-                    </div>
-
-                    <div class="field">
-
-                        <label>
-                            Date souhaitée
-                        </label>
-
-                        <input
-                            id="date"
-                            type="date">
-
-                    </div>
-
-                    <div class="field">
-
-                        <label>
-                            Description du besoin *
-                        </label>
-
-                        <textarea
-                            id="message"
-                            placeholder="Décrivez la machine, le problème ou votre projet..."
-                            required></textarea>
-
-                    </div>
-
-                    <button
-                        type="submit"
-                        class="btn primary">
-
-                        ✉ Préparer ma demande
-
-                    </button>
-
-                    <div
-                        class="success"
-                        id="success">
-
-                        Votre demande est prête.
-                        Votre messagerie va s'ouvrir.
-
-                    </div>
-
-                    <div
-                        class="error"
-                        id="error">
-
-                        Merci de remplir correctement
-                        tous les champs obligatoires.
-
-                    </div>
-
-                </form>
-
+</form>
             </div>
 
         </div>
